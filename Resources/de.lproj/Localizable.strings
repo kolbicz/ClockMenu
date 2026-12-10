@@ -1,0 +1,35 @@
+/* Menu */
+"Local: %@" = "Ortszeit: %@";
+"Same time as local" = "Keine Zeitverschiebung";
+"%@h ahead of local" = "%@ Std. vor der Ortszeit";
+"%@h behind local" = "%@ Std. hinter der Ortszeit";
+"Time Zone" = "Zeitzone";
+"24-Hour Time" = "24-Stunden-Format";
+"Show City in Menu Bar" = "Ort in der Menüleiste anzeigen";
+"Show Flag in Menu Bar" = "Flagge in der Menüleiste anzeigen";
+"Set Menu Bar Label…" = "Bezeichnung für die Menüleiste …";
+"Launch at Login" = "Bei der Anmeldung öffnen";
+"Quit" = "Beenden";
+
+/* Regions in the time zone menu */
+"Africa" = "Afrika";
+"Antarctica" = "Antarktis";
+"Arctic" = "Arktis";
+"Asia" = "Asien";
+"Atlantic" = "Atlantik";
+"Australia" = "Australien";
+"Europe" = "Europa";
+"Indian" = "Indischer Ozean";
+"North America" = "Nordamerika";
+"Pacific" = "Pazifik";
+"South America" = "Südamerika";
+
+/* Label dialog */
+"Menu Bar Label for %@" = "Bezeichnung in der Menüleiste für %@";
+"Leave empty to use the default (%@)." = "Leer lassen, um den Standard (%@) zu verwenden.";
+"Save" = "Sichern";
+"Cancel" = "Abbrechen";
+
+/* Date line in the menu */
+"date-locale" = "de_DE";
+"date-pattern" = "EEE, d. MMM";

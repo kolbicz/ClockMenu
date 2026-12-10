@@ -1,0 +1,4 @@
+/* English is the development language: the keys in the source are the English text,
+   except for these two, which control how the date line in the menu is formatted. */
+"date-locale" = "en_US_POSIX";
+"date-pattern" = "EEE d MMM";
