@@ -7,6 +7,7 @@ A small macOS menu bar app that shows the time in a second time zone.
 - 12- or 24-hour time, and a "+1" / "-1" marker when the other zone is on a different day
 - The menu shows both times and the difference to local time
 - English and German
+- Checks GitHub once a day for a newer release
 
 Requires macOS 14 or later.
 

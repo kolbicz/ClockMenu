@@ -4,6 +4,7 @@ import ServiceManagement
 @main
 struct ClockMenuApp: App {
     @StateObject private var clock = Clock()
+    @StateObject private var updates = UpdateChecker()
     @State private var launchAtLogin = SMAppService.mainApp.status == .enabled
     @AppStorage("timeZoneID") private var timeZoneID = "America/Sao_Paulo"
     @AppStorage("use24Hour") private var use24Hour = true
@@ -56,6 +57,13 @@ struct ClockMenuApp: App {
                     launchAtLogin = service.status == .enabled
                 }
             ))
+            Divider()
+            Button("About ClockMenu") { showAboutPanel() }
+            if let version = updates.availableVersion {
+                Button("Update Available: \(version)…") { updates.showUpdateAvailable(version) }
+            } else {
+                Button("Check for Updates…") { updates.check(userInitiated: true) }
+            }
             Divider()
             Button("Quit") { NSApp.terminate(nil) }
                 .keyboardShortcut("q")

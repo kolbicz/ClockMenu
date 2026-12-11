@@ -9,7 +9,21 @@
 "Show Flag in Menu Bar" = "Flagge in der Menüleiste anzeigen";
 "Set Menu Bar Label…" = "Bezeichnung für die Menüleiste …";
 "Launch at Login" = "Bei der Anmeldung öffnen";
+"About ClockMenu" = "Über ClockMenu";
+"Check for Updates…" = "Nach Updates suchen …";
+"Update Available: %@…" = "Update verfügbar: %@ …";
 "Quit" = "Beenden";
+
+/* About panel and update check */
+"The time in a second time zone, in the menu bar." = "Die Uhrzeit einer zweiten Zeitzone in der Menüleiste.";
+"A New Version Is Available" = "Eine neue Version ist verfügbar";
+"ClockMenu %@ is available. You have version %@." = "ClockMenu %1$@ ist verfügbar. Installiert ist Version %2$@.";
+"Download" = "Laden";
+"Later" = "Später";
+"ClockMenu Is Up to Date" = "ClockMenu ist aktuell";
+"Version %@ is the latest version." = "Version %@ ist die neueste Version.";
+"Could Not Check for Updates" = "Suche nach Updates fehlgeschlagen";
+"Check your internet connection and try again." = "Prüfe die Internetverbindung und versuche es erneut.";
 
 /* Regions in the time zone menu */
 "Africa" = "Afrika";
